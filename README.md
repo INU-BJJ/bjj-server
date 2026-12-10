@@ -1,4 +1,4 @@
-![밥점줘 앱의 식당별 메뉴, 메뉴 랭킹, 사진 리뷰, 캐릭터 뽑기 화면](..%2F..%2F..%2FBJJ%2F%EB%B0%A5%EC%A0%90%EC%A4%98%20%ED%99%8D%EB%B3%B4%ED%8F%AC%EC%8A%A4%ED%84%B0.png)
+<img width="1400" alt="밥점줘 홍보포스터" src="https://github.com/user-attachments/assets/6aea1241-b95c-4e34-b369-7b56a235eb40" />
 
 # 밥점줘 | 인천대학교 학식 평점 커뮤니티
 
